@@ -1,0 +1,1128 @@
+{
+ "snapshot": "snapshot_20261210T0818Z.json",
+ "at_utc": "2026-12-10T09:51:53+00:00",
+ "hours_after": 1.01,
+ "pools": {
+  "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo": {
+   "reserve_usd": 90322.2377,
+   "price_usd": 0.0014434118961555089,
+   "vol1_usd": 102865.95722786,
+   "vol24_usd": 3611131.1760248,
+   "chg1": 37.981,
+   "chg24": 5200.856
+  },
+  "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr": {
+   "reserve_usd": 511487.9188,
+   "price_usd": 0.0121162980594357,
+   "vol1_usd": 34915.737800919,
+   "vol24_usd": 1139087.31918615,
+   "chg1": -1.579,
+   "chg24": -16.14
+  },
+  "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ": {
+   "reserve_usd": 25637.1107,
+   "price_usd": 0.00013971816837450408,
+   "vol1_usd": 8561.7257402402,
+   "vol24_usd": 593318.721592722,
+   "chg1": 35.768,
+   "chg24": 0.038
+  },
+  "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD": {
+   "reserve_usd": 273622.8416,
+   "price_usd": 0.0022942560507698594,
+   "vol1_usd": 22860.7780429803,
+   "vol24_usd": 733621.716675201,
+   "chg1": -7.328,
+   "chg24": 36.643
+  },
+  "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD": {
+   "reserve_usd": 480984.8466,
+   "price_usd": 0.015790614288641758,
+   "vol1_usd": 2850.9201120893,
+   "vol24_usd": 344057.570497307,
+   "chg1": -1.182,
+   "chg24": -0.969
+  },
+  "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": {
+   "reserve_usd": 996711.0194,
+   "price_usd": 0.06129651597399604,
+   "vol1_usd": 24467.6282997098,
+   "vol24_usd": 1491976.94224554,
+   "chg1": -0.604,
+   "chg24": 1.953
+  },
+  "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz": {
+   "reserve_usd": 195439.2487,
+   "price_usd": 0.002562053789032693,
+   "vol1_usd": 4591.1211632102,
+   "vol24_usd": 377092.733416099,
+   "chg1": -0.872,
+   "chg24": -10.163
+  },
+  "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq": {
+   "reserve_usd": 131713.0964,
+   "price_usd": 0.0004069278310463431,
+   "vol1_usd": 6903.1172128732,
+   "vol24_usd": 403779.824070362,
+   "chg1": 3.256,
+   "chg24": 59.299
+  },
+  "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb": {
+   "reserve_usd": 12320.4264,
+   "price_usd": 2.3593197284392543e-05,
+   "vol1_usd": 828.0043649143,
+   "vol24_usd": 526296.25499805,
+   "chg1": 4.196,
+   "chg24": -58.187
+  },
+  "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi": {
+   "reserve_usd": 26686.4833,
+   "price_usd": 0.00012327342893420797,
+   "vol1_usd": 7177.1354573751,
+   "vol24_usd": 287879.73528387,
+   "chg1": -7.927,
+   "chg24": -41.357
+  },
+  "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG": {
+   "reserve_usd": 81289.8045,
+   "price_usd": 0.0004515195512832594,
+   "vol1_usd": 87731.3395901869,
+   "vol24_usd": 5145654.41727187,
+   "chg1": -17.782,
+   "chg24": 1045.828
+  },
+  "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3": {
+   "reserve_usd": 1266451.9378,
+   "price_usd": 0.0194306022805747,
+   "vol1_usd": 11650.1372159096,
+   "vol24_usd": 406973.952497889,
+   "chg1": -0.038,
+   "chg24": -2.877
+  },
+  "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD": {
+   "reserve_usd": 104131.5841,
+   "price_usd": 0.0018507483882648059,
+   "vol1_usd": 21909.9137091261,
+   "vol24_usd": 479130.411195862,
+   "chg1": 18.453,
+   "chg24": 126.23
+  },
+  "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp": {
+   "reserve_usd": 2288511.6411,
+   "price_usd": 0.08125951080447123,
+   "vol1_usd": 11973.6829844532,
+   "vol24_usd": 574059.645037942,
+   "chg1": -1.898,
+   "chg24": -6.392
+  },
+  "7ZGiDSzYnz6i4M2XitEjcVztJyo7YFio5PeC85aL8XxM": {
+   "reserve_usd": 3182.4377,
+   "price_usd": 2.949888615374387e-06,
+   "vol1_usd": 433.1828030621,
+   "vol24_usd": 883579.438514171,
+   "chg1": -30.964,
+   "chg24": -89.077
+  },
+  "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw": {
+   "reserve_usd": 3605472.183,
+   "price_usd": 0.05702461702898895,
+   "vol1_usd": 19160.6086077939,
+   "vol24_usd": 466655.596616478,
+   "chg1": -2.725,
+   "chg24": -0.653
+  },
+  "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w": {
+   "reserve_usd": 2663337.7601,
+   "price_usd": 0.999073070793377,
+   "vol1_usd": 134309.683793253,
+   "vol24_usd": 4246930.26771552,
+   "chg1": -0.359,
+   "chg24": -0.475
+  },
+  "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc": {
+   "reserve_usd": 39936.4729,
+   "price_usd": 0.00037944190425403905,
+   "vol1_usd": 3455.5996966271,
+   "vol24_usd": 46091.432575347,
+   "chg1": -2.58,
+   "chg24": -1.98
+  },
+  "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC": {
+   "reserve_usd": 743694.3816,
+   "price_usd": 0.02052688743248747,
+   "vol1_usd": 1462.5678316392,
+   "vol24_usd": 346477.294622719,
+   "chg1": 0.416,
+   "chg24": 3.156
+  },
+  "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1": {
+   "reserve_usd": 56355.8491,
+   "price_usd": 0.0007020779620677959,
+   "vol1_usd": 3724.9954977919,
+   "vol24_usd": 1683532.47756544,
+   "chg1": 11.281,
+   "chg24": 1287.31
+  },
+  "DooKsMJL138KtXmumQ14rrupLFPXwTDyn1azRzUXHcWH": {
+   "reserve_usd": 9519.5106,
+   "price_usd": 1.9099727678456897e-05,
+   "vol1_usd": 4333.3827861077,
+   "vol24_usd": 788330.80126234,
+   "chg1": -2.593,
+   "chg24": -28.354
+  },
+  "DfSgsP9SNCWN4NjuGXvZ7VTkqjC54CHSpp3QB5fsYddF": {
+   "reserve_usd": 89286.6138,
+   "price_usd": 0.0016873748498643073,
+   "vol1_usd": 25927.5263745196,
+   "vol24_usd": 1612459.91633885,
+   "chg1": -5.18,
+   "chg24": 2697.856
+  },
+  "HpHVgYFGpr7oH5v3w8DEJP2GiyRAyWa4xe77T51LNd9E": {
+   "reserve_usd": 248358.6055,
+   "price_usd": 0.0015340345864408573,
+   "vol1_usd": 78215.1554111732,
+   "vol24_usd": 3097149.3252954,
+   "chg1": 24.652,
+   "chg24": 339.148
+  },
+  "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL": {
+   "reserve_usd": 100318.6132,
+   "price_usd": 0.001217120998189553,
+   "vol1_usd": 5523.9990457476,
+   "vol24_usd": 324769.983581361,
+   "chg1": -3.351,
+   "chg24": -15.378
+  },
+  "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9": {
+   "reserve_usd": 1170550.2671,
+   "price_usd": 0.006905267795622138,
+   "vol1_usd": 2949.3196575434,
+   "vol24_usd": 727362.904893901,
+   "chg1": -0.356,
+   "chg24": -6.179
+  },
+  "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8": {
+   "reserve_usd": 200842.8681,
+   "price_usd": 0.003104341258658604,
+   "vol1_usd": 20482.0399040477,
+   "vol24_usd": 765353.672923961,
+   "chg1": 2.04,
+   "chg24": -3.512
+  },
+  "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR": {
+   "reserve_usd": 110549.4316,
+   "price_usd": 0.0013662868913231051,
+   "vol1_usd": 8586.8985409777,
+   "vol24_usd": 392730.666862387,
+   "chg1": 16.286,
+   "chg24": 18.865
+  },
+  "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu": {
+   "reserve_usd": 293417.7966,
+   "price_usd": 0.0037245697462718838,
+   "vol1_usd": 2634.8675646728,
+   "vol24_usd": 131916.984849705,
+   "chg1": -2.987,
+   "chg24": 8.224
+  },
+  "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9": {
+   "reserve_usd": 184082.7369,
+   "price_usd": 1.880995538521938e-06,
+   "vol1_usd": 4829.6158924988,
+   "vol24_usd": 179108.529338387,
+   "chg1": -0.773,
+   "chg24": -0.094
+  },
+  "AirCDeU4yL6hjuina65mtWAKzmex7STKZSiNMYZhzKt2": {
+   "reserve_usd": 21527.6532,
+   "price_usd": 7.008490478462994e-05,
+   "vol1_usd": 131.3999614586,
+   "vol24_usd": 35378.9270736648,
+   "chg1": 0.508,
+   "chg24": -10.701
+  },
+  "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha": {
+   "reserve_usd": 1953323.7318,
+   "price_usd": 0.05260504087998105,
+   "vol1_usd": 38694.7818873885,
+   "vol24_usd": 1358083.69406882,
+   "chg1": -3.611,
+   "chg24": 2.787
+  },
+  "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN": {
+   "reserve_usd": 117973.7323,
+   "price_usd": 0.02065167724110738,
+   "vol1_usd": 1203.1420673742,
+   "vol24_usd": 131699.015368798,
+   "chg1": 1.021,
+   "chg24": 3.737
+  },
+  "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn": {
+   "reserve_usd": 63788.412,
+   "price_usd": 0.0003379817722804154,
+   "vol1_usd": 1136.1098716825,
+   "vol24_usd": 103868.977250503,
+   "chg1": 2.982,
+   "chg24": -32.626
+  },
+  "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx": {
+   "reserve_usd": 3362076.6201,
+   "price_usd": 0.11797955420036128,
+   "vol1_usd": 17219.9294766436,
+   "vol24_usd": 420768.844984414,
+   "chg1": -1.655,
+   "chg24": 1.501
+  },
+  "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF": {
+   "reserve_usd": 3597992.4595,
+   "price_usd": 1458.3872836939477,
+   "vol1_usd": 260212.68958715,
+   "vol24_usd": 13508900.3860801,
+   "chg1": -0.003,
+   "chg24": 1.633
+  },
+  "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": {
+   "reserve_usd": 2390958.9699,
+   "price_usd": 138.7851897158355,
+   "vol1_usd": 76873.5185633189,
+   "vol24_usd": 4309985.49095186,
+   "chg1": 1.188,
+   "chg24": 4.69
+  },
+  "2m39qTCX4tXP9cZPuEgdHjLuyNZxqZxQ6NzksvZXG7qx": {
+   "reserve_usd": 3403.7019,
+   "price_usd": 4.079048716375798e-06,
+   "vol1_usd": 756.4371577906,
+   "vol24_usd": 693345.81224708,
+   "chg1": -17.606,
+   "chg24": -80.4
+  },
+  "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1": {
+   "reserve_usd": 139585.5026,
+   "price_usd": 0.0013824264019455153,
+   "vol1_usd": 4699.3184196302,
+   "vol24_usd": 170819.233238988,
+   "chg1": 0.552,
+   "chg24": 14.752
+  },
+  "CCnd1qnthYWizxiwZCtdZKtRWKL1khsp24wBU5LDbkr4": {
+   "reserve_usd": 1470.3302,
+   "price_usd": 1.4474939659181523e-06,
+   "vol1_usd": 0.0,
+   "vol24_usd": 308903.245432965,
+   "chg1": 0.0,
+   "chg24": -98.872
+  },
+  "8ewuF2o8ACro7fqWepZ3tKhkbBjndZU4Ldk9scRPw83d": {
+   "reserve_usd": 84578.0012,
+   "price_usd": 0.0005585787051249248,
+   "vol1_usd": 593.4020432322,
+   "vol24_usd": 42349.494421675,
+   "chg1": 0.905,
+   "chg24": 13.58
+  },
+  "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": {
+   "reserve_usd": 3348071.5292,
+   "price_usd": 0.763149883797381,
+   "vol1_usd": 45666.5459875595,
+   "vol24_usd": 1466756.47994543,
+   "chg1": -0.817,
+   "chg24": 3.857
+  },
+  "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc": {
+   "reserve_usd": 58070.6259,
+   "price_usd": 0.000373381137137404,
+   "vol1_usd": 76255.160179329,
+   "vol24_usd": 1665642.90365482,
+   "chg1": 40.927,
+   "chg24": 757.689
+  },
+  "DPAU7wDyMXDgNAfzQYMfyNqmTjzcoRsSPA2LeGH71hgi": {
+   "reserve_usd": 1976693.7862,
+   "price_usd": 131.53919250548458,
+   "vol1_usd": 22524.491077753,
+   "vol24_usd": 11271040.2799719,
+   "chg1": -0.596,
+   "chg24": 2.398
+  },
+  "EymCwoKYN9g8quqTCcKPPrsxAeZXKCHWs2oBAfuFuLui": {
+   "reserve_usd": 37111.4812,
+   "price_usd": 0.0001838086686631063,
+   "vol1_usd": 1066.0544638653,
+   "vol24_usd": 165132.932233732,
+   "chg1": 2.752,
+   "chg24": 96.038
+  },
+  "CqmwcyB7fGor8z7As56yXBQzWjy7MnACtmj6wuLHgV5H": {
+   "reserve_usd": 108437.7512,
+   "price_usd": 0.0006022434970787738,
+   "vol1_usd": 2391.7567785849,
+   "vol24_usd": 137302.533625431,
+   "chg1": 3.161,
+   "chg24": 76.818
+  },
+  "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ": {
+   "reserve_usd": 33941.6707,
+   "price_usd": 0.00013490857963842796,
+   "vol1_usd": 3857.6404966289,
+   "vol24_usd": 76007.1378507337,
+   "chg1": -3.159,
+   "chg24": 7.649
+  },
+  "Fsh341BW29hKREf9tuWqKBXxRSXNV3752E7pgH4LPXqU": {
+   "reserve_usd": 121883.4845,
+   "price_usd": 0.003219302077251077,
+   "vol1_usd": 259.4518801193,
+   "vol24_usd": 8598.7730701533,
+   "chg1": -0.217,
+   "chg24": -5.888
+  },
+  "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2": {
+   "reserve_usd": 99002.854,
+   "price_usd": 0.7606560351022084,
+   "vol1_usd": 11531.3639376297,
+   "vol24_usd": 274844.366855598,
+   "chg1": -1.214,
+   "chg24": 3.261
+  },
+  "6qz7THwQvcjF3HyDGLuKaLBUk6EyJKeZXZMWLAeiwfjd": {
+   "reserve_usd": 1978054.9519,
+   "price_usd": 0.6314339840022012,
+   "vol1_usd": 7585.3866881743,
+   "vol24_usd": 475143.260828975,
+   "chg1": -1.006,
+   "chg24": 0.499
+  },
+  "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A": {
+   "reserve_usd": 168414.7515,
+   "price_usd": 0.001057392615105664,
+   "vol1_usd": 1515.3055587337,
+   "vol24_usd": 55571.554547694,
+   "chg1": 0.114,
+   "chg24": 1.887
+  },
+  "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp": {
+   "reserve_usd": 2056692.6903,
+   "price_usd": 0.02298855669116264,
+   "vol1_usd": 5218.7724092846,
+   "vol24_usd": 343659.83618099,
+   "chg1": -0.267,
+   "chg24": 0.078
+  },
+  "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS": {
+   "reserve_usd": 30627.4404,
+   "price_usd": 7.328851419702284e-05,
+   "vol1_usd": 2846.5544595245,
+   "vol24_usd": 60085.5559019068,
+   "chg1": -4.586,
+   "chg24": -28.231
+  },
+  "FFcYgSSgWHforA9rXXkA48p8YFoz8TSW85Jpo3CQHDyS": {
+   "reserve_usd": 444950.2338,
+   "price_usd": 0.005200821744044542,
+   "vol1_usd": 2860.8879056274,
+   "vol24_usd": 194690.903966858,
+   "chg1": -0.955,
+   "chg24": 17.585
+  },
+  "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama": {
+   "reserve_usd": 1640415.3433,
+   "price_usd": 0.020385132496428787,
+   "vol1_usd": 9302.2674516744,
+   "vol24_usd": 218598.681129864,
+   "chg1": 2.035,
+   "chg24": 1.479
+  },
+  "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf": {
+   "reserve_usd": 112143.2746,
+   "price_usd": 0.0004770395023520016,
+   "vol1_usd": 2393.038354594,
+   "vol24_usd": 102610.900702476,
+   "chg1": -2.322,
+   "chg24": -15.309
+  },
+  "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD": {
+   "reserve_usd": 2682914.8916,
+   "price_usd": 0.13377125815966218,
+   "vol1_usd": 7442.4902614189,
+   "vol24_usd": 499523.259019287,
+   "chg1": -0.97,
+   "chg24": -0.054
+  },
+  "ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR": {
+   "reserve_usd": 13450.218,
+   "price_usd": 4.903942065293169e-05,
+   "vol1_usd": 2363.2229025155,
+   "vol24_usd": 8862.3948053384,
+   "chg1": -2.047,
+   "chg24": 33.643
+  },
+  "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX": {
+   "reserve_usd": 1189762.862,
+   "price_usd": 0.011305599358443134,
+   "vol1_usd": 18101.2502950825,
+   "vol24_usd": 276365.47425915,
+   "chg1": -2.062,
+   "chg24": -2.929
+  },
+  "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL": {
+   "reserve_usd": 0.5307,
+   "price_usd": 5.0041446106714285e-06,
+   "vol1_usd": 0.0,
+   "vol24_usd": 10887815.0543861,
+   "chg1": 0.0,
+   "chg24": 80.183
+  },
+  "G81JD3ALyy4y1yknAyYyCz3aRZkQEEma2sH1oQcMx33h": {
+   "reserve_usd": 82577.0384,
+   "price_usd": 0.0007217008033117896,
+   "vol1_usd": 2119.4812357962,
+   "vol24_usd": 404307.155918808,
+   "chg1": -3.795,
+   "chg24": -18.649
+  },
+  "4R8CiMnJWDNoes3fQi1ccPFJygPXazaHaWpHrN3rZeNj": {
+   "reserve_usd": 142015.3105,
+   "price_usd": 0.0012456959231887871,
+   "vol1_usd": 65.6457832324,
+   "vol24_usd": 42307.2664302809,
+   "chg1": 0.236,
+   "chg24": 3.25
+  },
+  "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR": {
+   "reserve_usd": 1329623.2772,
+   "price_usd": 0.2522016381077328,
+   "vol1_usd": 691.0274168558,
+   "vol24_usd": 96503.9560691056,
+   "chg1": 0.364,
+   "chg24": 0.258
+  },
+  "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71": {
+   "reserve_usd": 122059.8457,
+   "price_usd": 0.0010470693989174885,
+   "vol1_usd": 1420.6421250932,
+   "vol24_usd": 116644.737812811,
+   "chg1": -1.277,
+   "chg24": -3.914
+  },
+  "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL": {
+   "reserve_usd": 30841.3127,
+   "price_usd": 0.0001459721408165691,
+   "vol1_usd": 1937.9685679356,
+   "vol24_usd": 233488.607335067,
+   "chg1": -1.705,
+   "chg24": 94.41
+  },
+  "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V": {
+   "reserve_usd": 227533.5571,
+   "price_usd": 0.08163172455171475,
+   "vol1_usd": 4455.8457493328,
+   "vol24_usd": 178188.379126127,
+   "chg1": -1.395,
+   "chg24": -5.962
+  },
+  "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2": {
+   "reserve_usd": 1160886.7941,
+   "price_usd": 1.1802913683406178,
+   "vol1_usd": 40756.8950335904,
+   "vol24_usd": 1568743.37382862,
+   "chg1": -0.644,
+   "chg24": 0.384
+  },
+  "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": {
+   "reserve_usd": 1187390.7969,
+   "price_usd": 0.01887773760047795,
+   "vol1_usd": 85274.2265894316,
+   "vol24_usd": 1787646.50351785,
+   "chg1": -1.315,
+   "chg24": 0.288
+  },
+  "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ": {
+   "reserve_usd": 28202.8457,
+   "price_usd": 0.00013921079152154751,
+   "vol1_usd": 3458.1215762481,
+   "vol24_usd": 91892.974269855,
+   "chg1": 9.158,
+   "chg24": -24.078
+  },
+  "3Uq381E8SfUit1AG5zXMQC9VmjJJJDMzenPm26DkvLeK": {
+   "reserve_usd": 728976.5758,
+   "price_usd": 0.036637383665190267,
+   "vol1_usd": 8923.3216826192,
+   "vol24_usd": 270374.630324467,
+   "chg1": 0.386,
+   "chg24": 4.907
+  },
+  "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB": {
+   "reserve_usd": 49860.9306,
+   "price_usd": 0.00019878852645753868,
+   "vol1_usd": 596.304210226,
+   "vol24_usd": 73884.1675645391,
+   "chg1": -1.717,
+   "chg24": 2.803
+  },
+  "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn": {
+   "reserve_usd": 27155.7844,
+   "price_usd": 7.935202995048736e-05,
+   "vol1_usd": 1786.3952234375,
+   "vol24_usd": 212840.95232876,
+   "chg1": 3.254,
+   "chg24": -56.058
+  },
+  "31KrYUDzgEQhEgr1JSNVfHAknWACcF97CtUaU8enKQsy": {
+   "reserve_usd": 2185629.5826,
+   "price_usd": 62.44295448287911,
+   "vol1_usd": 22277.5596598012,
+   "vol24_usd": 2170454.07781615,
+   "chg1": -0.348,
+   "chg24": 3.012
+  },
+  "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": {
+   "reserve_usd": 2955574.5173,
+   "price_usd": 781.1444116430758,
+   "vol1_usd": 335590.126755723,
+   "vol24_usd": 10516328.4721934,
+   "chg1": -0.972,
+   "chg24": 3.183
+  },
+  "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC": {
+   "reserve_usd": 432342.3437,
+   "price_usd": 0.0010729356135100528,
+   "vol1_usd": 1182.2171710052,
+   "vol24_usd": 44454.267100999,
+   "chg1": -0.367,
+   "chg24": 1.027
+  },
+  "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt": {
+   "reserve_usd": 2269778.4355,
+   "price_usd": 0.009706497951176968,
+   "vol1_usd": 9085.9424894931,
+   "vol24_usd": 340387.404776334,
+   "chg1": -1.076,
+   "chg24": -1.261
+  },
+  "FXcydxGeshsAw9FddHnBoV7aHFDCasXpyrebnGYNYKGt": {
+   "reserve_usd": 74501.7773,
+   "price_usd": 0.001206811260471495,
+   "vol1_usd": 24168.4139757148,
+   "vol24_usd": 1322946.03345622,
+   "chg1": -11.073,
+   "chg24": 1302.912
+  },
+  "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX": {
+   "reserve_usd": 458541.2516,
+   "price_usd": 0.06208838097900921,
+   "vol1_usd": 59725.7428052907,
+   "vol24_usd": 1336518.95240887,
+   "chg1": 0.513,
+   "chg24": 3.834
+  },
+  "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU": {
+   "reserve_usd": 12514.3528,
+   "price_usd": 2.5271471580648506e-05,
+   "vol1_usd": 1314.9382689209,
+   "vol24_usd": 22446.0266484992,
+   "chg1": -0.436,
+   "chg24": -26.191
+  },
+  "2rL51cFwMgqjdxGnkRkkznu3W6McDu1Vmr6dDhCGqmZ9": {
+   "reserve_usd": 0.0239,
+   "price_usd": 0.20633501177392505,
+   "vol1_usd": 0.0,
+   "vol24_usd": 47564505.2757417,
+   "chg1": 0.0,
+   "chg24": 1535010.963
+  },
+  "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe": {
+   "reserve_usd": 135388.5566,
+   "price_usd": 138.5158282727977,
+   "vol1_usd": 12002.3387267515,
+   "vol24_usd": 1796233.10137765,
+   "chg1": 0.498,
+   "chg24": 4.516
+  },
+  "5N9gxUqg5PZFXcH7XZAMUeRh3phNGVPm7KWY5ix1XYkQ": {
+   "reserve_usd": 10269.6347,
+   "price_usd": 2.77016536611957e-05,
+   "vol1_usd": 2009.6732283577,
+   "vol24_usd": 96470.1337384609,
+   "chg1": 4.012,
+   "chg24": 179.226
+  },
+  "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm": {
+   "reserve_usd": 3151024.7984,
+   "price_usd": 781.4347127221461,
+   "vol1_usd": 301748.964234757,
+   "vol24_usd": 8527959.23028656,
+   "chg1": -1.208,
+   "chg24": 3.278
+  },
+  "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz": {
+   "reserve_usd": 46699.0005,
+   "price_usd": 0.06178925465619289,
+   "vol1_usd": 7194.7725234974,
+   "vol24_usd": 261562.16272199,
+   "chg1": -0.38,
+   "chg24": 3.155
+  },
+  "GuPbekwP9MqB23CghhiMQZTaigPdUJooovo1neCErhM8": {
+   "reserve_usd": 236601.3996,
+   "price_usd": 0.018556595546512,
+   "vol1_usd": 2236.1950892225,
+   "vol24_usd": 118787.106070977,
+   "chg1": -1.291,
+   "chg24": 15.322
+  },
+  "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB": {
+   "reserve_usd": 23552.2716,
+   "price_usd": 7.252267317175958e-05,
+   "vol1_usd": 1612.7637630965,
+   "vol24_usd": 387367.943618594,
+   "chg1": 12.403,
+   "chg24": 71.554
+  },
+  "6hYFMyE2BYYScTErqUeCKhihQ5X9j2WD2z9waTdwy38N": {
+   "reserve_usd": 71502.1736,
+   "price_usd": 0.0008533305027414257,
+   "vol1_usd": 836.2774679959,
+   "vol24_usd": 81511.9581616788,
+   "chg1": -5.726,
+   "chg24": 43.499
+  },
+  "6a3m2EgFFKfsFuQtP4LJJXPcAe3TQYXNyHUjjZpUxYgd": {
+   "reserve_usd": 1018877.9246,
+   "price_usd": 3.285898272522228,
+   "vol1_usd": 54926.6031240741,
+   "vol24_usd": 3413977.14994035,
+   "chg1": 0.098,
+   "chg24": -0.323
+  },
+  "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk": {
+   "reserve_usd": 1689999.9743,
+   "price_usd": 0.6684582834893386,
+   "vol1_usd": 40285.1596155523,
+   "vol24_usd": 2784562.28593017,
+   "chg1": 2.626,
+   "chg24": 95.117
+  },
+  "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN": {
+   "reserve_usd": 141408.2803,
+   "price_usd": 0.003996844305777512,
+   "vol1_usd": 7259.7333233339,
+   "vol24_usd": 430271.094175062,
+   "chg1": 3.91,
+   "chg24": 20.034
+  },
+  "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y": {
+   "reserve_usd": 60782.8639,
+   "price_usd": 0.16902527114661856,
+   "vol1_usd": 3809.2196878374,
+   "vol24_usd": 514043.759747844,
+   "chg1": -1.452,
+   "chg24": 4.179
+  },
+  "3nLR2KnqC4ZHmPbjJgZCmfKazPjyxZEeqQv77sctcs4P": {
+   "reserve_usd": 104386.075,
+   "price_usd": 1459.0654340892117,
+   "vol1_usd": 14171.946451108,
+   "vol24_usd": 578416.127437921,
+   "chg1": 0.245,
+   "chg24": 1.635
+  },
+  "2DVbU5h8JCd37gaXAJUZ4t77HsjJW22LLduTZk7GSa43": {
+   "reserve_usd": 169997.7276,
+   "price_usd": 0.0018109108034983351,
+   "vol1_usd": 3500.4742287255,
+   "vol24_usd": 70072.1442891488,
+   "chg1": 0.053,
+   "chg24": -9.79
+  },
+  "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x": {
+   "reserve_usd": 397404.6176,
+   "price_usd": 0.16894606131326673,
+   "vol1_usd": 7469.0793894963,
+   "vol24_usd": 286069.660636952,
+   "chg1": -1.118,
+   "chg24": 4.151
+  },
+  "5Guq7ooZFtNju48kVNRzCVJmE9erW4DPcTQyrAk3z4UE": {
+   "reserve_usd": 464288.7858,
+   "price_usd": 0.01354547017371872,
+   "vol1_usd": 2150.2326250049,
+   "vol24_usd": 244913.476973257,
+   "chg1": -0.331,
+   "chg24": -0.136
+  },
+  "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy": {
+   "reserve_usd": 1125196.2684,
+   "price_usd": 0.020104894281493275,
+   "vol1_usd": 2649.4202924343,
+   "vol24_usd": 151797.668313261,
+   "chg1": 0.623,
+   "chg24": 0.581
+  },
+  "Fwp2NqcjVWCA86mXXZwtCCAN2G3RgW25SQcGf7wedjRi": {
+   "reserve_usd": 19484.9082,
+   "price_usd": 7.504847044330575e-05,
+   "vol1_usd": 1232.6814322463,
+   "vol24_usd": 72482.0140603336,
+   "chg1": -3.788,
+   "chg24": -39.319
+  },
+  "4RLTAZp37cxrx1Lj5fo1gZn6vWf9PoS8CWVMMBbJBubR": {
+   "reserve_usd": 25269.6707,
+   "price_usd": 0.0001595562304296405,
+   "vol1_usd": 2926.3348044058,
+   "vol24_usd": 16930.2227987158,
+   "chg1": 15.347,
+   "chg24": 13.221
+  },
+  "JBofT1n36LTSjABFFjrds13FEs7UwitA56CFUfpxA73P": {
+   "reserve_usd": 122855.0177,
+   "price_usd": 0.0015143138762512454,
+   "vol1_usd": 3582.2873143001,
+   "vol24_usd": 354301.984575773,
+   "chg1": 1.509,
+   "chg24": 1.847
+  },
+  "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": {
+   "reserve_usd": 978377.6197,
+   "price_usd": 0.061636335078699755,
+   "vol1_usd": 870.6793842391,
+   "vol24_usd": 153923.907389318,
+   "chg1": -0.159,
+   "chg24": 2.484
+  },
+  "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": {
+   "reserve_usd": 14369850.563,
+   "price_usd": 59.67131950436765,
+   "vol1_usd": 1499860.42646321,
+   "vol24_usd": 85416569.3765183,
+   "chg1": -0.032,
+   "chg24": -0.633
+  },
+  "DkRGxzA6FpbvYNi4dJhBtCvbMZmC3qNX8xAhdiibhgYN": {
+   "reserve_usd": 0.006,
+   "price_usd": 1.2262211435673007,
+   "vol1_usd": 0.0,
+   "vol24_usd": 38034489.4839851,
+   "chg1": 0.0,
+   "chg24": 72555.143
+  },
+  "BWMoGuPgHTjqojkyHrJoiY2yH7sVGm2H6JisUHvxGxuf": {
+   "reserve_usd": 145873.2282,
+   "price_usd": 0.0018471619282229002,
+   "vol1_usd": 3905476.75822939,
+   "vol24_usd": 37917633.8293901,
+   "chg1": 42.346,
+   "chg24": 4181.179
+  },
+  "56qoem23TVXKNZx4v6xXFWMi9JUu2spEzCi3zzwEed6t": {
+   "reserve_usd": 0.0477,
+   "price_usd": 0.00014838637372171796,
+   "vol1_usd": 0.0,
+   "vol24_usd": 27333528.5792209,
+   "chg1": 0.0,
+   "chg24": 165.08
+  },
+  "57haiUrj2fL77rH3vVu5BYtA3G4yHR54iqRx4jErdR6i": {
+   "reserve_usd": 0.0417,
+   "price_usd": 0.00013631550431935204,
+   "vol1_usd": 0.0,
+   "vol24_usd": 21388615.381981,
+   "chg1": 0.0,
+   "chg24": 117.569
+  },
+  "GTw9WGDbpftAsMxWJ431a5PRo1Ms2WVN8pdd2a1rW9vZ": {
+   "reserve_usd": 72243.6402,
+   "price_usd": 3.3558810841059484e-09,
+   "vol1_usd": 0.0,
+   "vol24_usd": 24397843.6350717,
+   "chg1": 0.0,
+   "chg24": -99.919
+  },
+  "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT": {
+   "reserve_usd": 1083826.6106,
+   "price_usd": 0.9944659571353677,
+   "vol1_usd": 170301.258970917,
+   "vol24_usd": 22641445.9187513,
+   "chg1": -0.267,
+   "chg24": -0.694
+  },
+  "7E8DcFd8CM5k6ranKahaGg7jiGVTDBMxiCWeK4Z46hBN": {
+   "reserve_usd": 0.00128401159,
+   "price_usd": 4.0288183370489764e-07,
+   "vol1_usd": 0.0,
+   "vol24_usd": 21182065.6882596,
+   "chg1": 0.0,
+   "chg24": -98.905
+  },
+  "5UF6iVpadXBzy4PPKCRkeS6CsmJrHfBobFsZWhxeA8fc": {
+   "reserve_usd": 0.006,
+   "price_usd": 1.632067299522239e-07,
+   "vol1_usd": 0.0,
+   "vol24_usd": 20852769.618565,
+   "chg1": 0.0,
+   "chg24": -99.612
+  },
+  "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6": {
+   "reserve_usd": 2502438.0014,
+   "price_usd": 59.85321283550021,
+   "vol1_usd": 237921.459199053,
+   "vol24_usd": 19803549.4943142,
+   "chg1": 0.338,
+   "chg24": -0.58
+  },
+  "xFT7ksMgkurqKjact5KX3DB1jq6EgBK7u5h7TcwdQ5n": {
+   "reserve_usd": 0.0358,
+   "price_usd": 0.00010208600215977595,
+   "vol1_usd": 0.0,
+   "vol24_usd": 17064291.1480133,
+   "chg1": 0.0,
+   "chg24": 160.384
+  },
+  "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu": {
+   "reserve_usd": 98663.2335,
+   "price_usd": 59.83498343827676,
+   "vol1_usd": 839058.131388418,
+   "vol24_usd": 18260567.5021554,
+   "chg1": 0.338,
+   "chg24": -0.6
+  },
+  "6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9": {
+   "reserve_usd": 5783164.4993,
+   "price_usd": 11.63244378040815,
+   "vol1_usd": 0.0,
+   "vol24_usd": 16585284.0137797,
+   "chg1": 0.0,
+   "chg24": 2660435847.129
+  },
+  "8GGdCR8rzAiz7VJcJj6LZZ6DbLnUD7oZNchUYoMkCZyb": {
+   "reserve_usd": 2.80861942921359e-06,
+   "price_usd": 0.0618701175318955,
+   "vol1_usd": 0.0,
+   "vol24_usd": 16569342.4987733,
+   "chg1": 0.0,
+   "chg24": 84532.047
+  },
+  "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv": {
+   "reserve_usd": 5056890.6756,
+   "price_usd": 59.67261881992126,
+   "vol1_usd": 355328.88372919,
+   "vol24_usd": 16136193.0320352,
+   "chg1": -0.032,
+   "chg24": -0.633
+  },
+  "Fg2Rf48SWwYaduJEPaohLzEgHUYxu3VEy4ZfY4BmGzZF": {
+   "reserve_usd": 0.006,
+   "price_usd": 0.00010483349815110726,
+   "vol1_usd": 0.0,
+   "vol24_usd": 14943508.2799734,
+   "chg1": 0.0,
+   "chg24": 79.028
+  },
+  "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM": {
+   "reserve_usd": 2874244.6761,
+   "price_usd": 47872.67622692768,
+   "vol1_usd": 354993.221675514,
+   "vol24_usd": 14503937.4564096,
+   "chg1": 0.455,
+   "chg24": -0.633
+  },
+  "2rrihTthsCCTHyX4YZBu547GFy1McnCyq8EQ44fDo5Az": {
+   "reserve_usd": 0.0298,
+   "price_usd": 0.00014505810640367888,
+   "vol1_usd": 0.0,
+   "vol24_usd": 14088174.1347449,
+   "chg1": 0.0,
+   "chg24": 96.991
+  },
+  "B8zYe881fcp245K4yBtRVAKKH3WYbtP98veEmHEDDDFd": {
+   "reserve_usd": 32.1801,
+   "price_usd": 0.00836645226745592,
+   "vol1_usd": 0.0,
+   "vol24_usd": 13840790.862921,
+   "chg1": 0.0,
+   "chg24": 16236.479
+  },
+  "CQcRPVafJYpDF5pF8EFdux2RV4yatiN3VdM2VhkqdVfm": {
+   "reserve_usd": 6.950925371e-07,
+   "price_usd": 9.940682524421283e-05,
+   "vol1_usd": 0.0,
+   "vol24_usd": 12447811.8350135,
+   "chg1": 0.0,
+   "chg24": 148.902
+  },
+  "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72": {
+   "reserve_usd": 1016332.6914,
+   "price_usd": 47872.67622692768,
+   "vol1_usd": 196847.994970925,
+   "vol24_usd": 12338570.2696961,
+   "chg1": 0.454,
+   "chg24": -0.633
+  },
+  "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt": {
+   "reserve_usd": 259309.5038,
+   "price_usd": 119.47323898152321,
+   "vol1_usd": 79504.6893312106,
+   "vol24_usd": 10596096.1415221,
+   "chg1": 0.543,
+   "chg24": 3.974
+  },
+  "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5": {
+   "reserve_usd": 3439799.5861,
+   "price_usd": 721.4213683197219,
+   "vol1_usd": 81017.7344752698,
+   "vol24_usd": 11409428.8072679,
+   "chg1": 0.398,
+   "chg24": 10.515
+  },
+  "4juts1P1zDpfZNC5gU5TKS12secEHprMTBjHAEJ5Z7sn": {
+   "reserve_usd": 0.1975,
+   "price_usd": 0.00014506338222445198,
+   "vol1_usd": 0.1138578047,
+   "vol24_usd": 10991992.3518936,
+   "chg1": -92.254,
+   "chg24": 131.347
+  },
+  "667tKYg3wFzrwZyW2cGVnHZast68eLSeCre7EzppDkA3": {
+   "reserve_usd": 1.987714043e-06,
+   "price_usd": 2.5357116231881465,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9863553.49930974,
+   "chg1": 0.0,
+   "chg24": 3525843.306
+  },
+  "GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon": {
+   "reserve_usd": 0.006,
+   "price_usd": 8.191092769266845e-05,
+   "vol1_usd": 0.0,
+   "vol24_usd": 10875553.4704458,
+   "chg1": 0.0,
+   "chg24": 109.994
+  },
+  "22DQi1ZP2BcUSXJeQq3rBb1mZLttNG7pDxm3f7GQZz6s": {
+   "reserve_usd": 0.0119,
+   "price_usd": 0.00011819939671722485,
+   "vol1_usd": 0.0,
+   "vol24_usd": 10862939.9472557,
+   "chg1": 0.0,
+   "chg24": 74.875
+  },
+  "FJMWBGPmusH5JiyHXanAPxbiUKMsTfhGUGneUuzqNE8L": {
+   "reserve_usd": 3.91520121269504e-06,
+   "price_usd": 1.2140659182772064,
+   "vol1_usd": 0.0,
+   "vol24_usd": 10228994.6985121,
+   "chg1": 0.0,
+   "chg24": 663.854
+  },
+  "J6rJxGHSzbKMqdrauP7JVQvGn6PeVoiL6GVMHWbPqwfs": {
+   "reserve_usd": 0.0477,
+   "price_usd": 0.06195680551957461,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9995690.47202321,
+   "chg1": 0.0,
+   "chg24": 5784886.877
+  },
+  "H1UhQXQqZjpTfLdum12rT8XfjyN1UofL8jSB9HyxCNRx": {
+   "reserve_usd": 0.0418,
+   "price_usd": 3.23599416943402,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9959729.96901089,
+   "chg1": 0.0,
+   "chg24": 5140032.423
+  },
+  "CBUAvcapepeWELH3ai1HcpgGQfwxJVSPpHbvKF9cmWvz": {
+   "reserve_usd": 0.0477,
+   "price_usd": 2.485129950964935,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9891353.66505241,
+   "chg1": 0.0,
+   "chg24": 6348107.948
+  },
+  "Gf7eoqZwaN87ZLLXrk4q1ZhRte6MbsUKH2xkkhTDbNR": {
+   "reserve_usd": 1.54641374855581e-06,
+   "price_usd": 3.2231755930622668,
+   "vol1_usd": 0.0,
+   "vol24_usd": 4033180.29212714,
+   "chg1": 0.0,
+   "chg24": 3631761.6
+  },
+  "9pogmihzYdRivQyoixqoY2of34hRzqC4KLZPcCXwn6Fh": {
+   "reserve_usd": 0.006,
+   "price_usd": 7.38697020882059e-05,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9805335.2455775,
+   "chg1": 0.0,
+   "chg24": 88.807
+  },
+  "FqgkM3WdKepXs8ED79YdiUkf2UNVtxiakYhnZAnXBzJf": {
+   "reserve_usd": 0.0119,
+   "price_usd": 0.00010215339693625143,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9767630.45137435,
+   "chg1": 0.0,
+   "chg24": 103.085
+  },
+  "8K12tX2SzKbvRg48ryY5Nn8cLYb7tdVRBeVi2Tu4qza6": {
+   "reserve_usd": 1.93938945614656e-06,
+   "price_usd": 2.9410242459783014,
+   "vol1_usd": 0.0,
+   "vol24_usd": 9677515.55860484,
+   "chg1": 0.0,
+   "chg24": 81921.96
+  },
+  "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA": {
+   "reserve_usd": 1288404.6891,
+   "price_usd": 47825.460637562166,
+   "vol1_usd": 208823.647633808,
+   "vol24_usd": 9537009.04007272,
+   "chg1": 0.177,
+   "chg24": -0.751
+  },
+  "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP": {
+   "reserve_usd": 33808.1321,
+   "price_usd": 0.20002933579978505,
+   "vol1_usd": 2097.648856933,
+   "vol24_usd": 95368.786255486,
+   "chg1": -1.919,
+   "chg24": 1.509
+  },
+  "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1": {
+   "reserve_usd": 85466.9731,
+   "price_usd": 0.11825117352958667,
+   "vol1_usd": 6821.1899425697,
+   "vol24_usd": 117404.684397829,
+   "chg1": -1.468,
+   "chg24": 1.62
+  },
+  "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ": {
+   "reserve_usd": 106731.5669,
+   "price_usd": 0.15422373553524873,
+   "vol1_usd": 276.2072740096,
+   "vol24_usd": 27350.5004147027,
+   "chg1": -1.342,
+   "chg24": 0.738
+  },
+  "8erNF5u3CHrqZJXtkfY8CjSxFYF1yqHmN8uDbAhk6tWM": {
+   "reserve_usd": 57855.2526,
+   "price_usd": 0.04196514338455502,
+   "vol1_usd": 12934.6651894892,
+   "vol24_usd": 266193.380058987,
+   "chg1": -1.029,
+   "chg24": 3.539
+  },
+  "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG": {
+   "reserve_usd": 351941.7285,
+   "price_usd": 1.019299852953919,
+   "vol1_usd": 12125.0416575185,
+   "vol24_usd": 264016.148797123,
+   "chg1": 0.408,
+   "chg24": -1.903
+  }
+ },
+ "missing": []
+}

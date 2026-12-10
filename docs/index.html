@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Volume — how much of a Solana pool's volume comes straight back</title>
+<meta name="description" content="Paste a Solana pool or token. Echo Volume splits its recent trades by wallet and shows how much of the volume is wallets trading against themselves. Data by Coingecko API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./">Echo<span>Volume</span></a>
+    <nav><a href="#check">Check a pool</a><a href="#study">Today's study</a><a href="#method">Method</a><a href="https://github.com/realcdh/echo-volume">Code</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Volume on a Solana pool is not the same as people trading it.</h1>
+    <p class="lede">Echo Volume reads a pool's latest trades and asks one question per wallet: did this money come back? A wallet that buys $10K and sells $10K in the same window added $20K of volume and changed nothing. That part is the <b>echo</b>. What remains is the volume that moved positions.</p>
+  </section>
+
+  <section id="check" class="card">
+    <form id="form" autocomplete="off">
+      <label for="addr">Solana pool or token address</label>
+      <div class="row">
+        <input id="addr" name="addr" placeholder="e.g. a pump.fun mint or a Raydium pool" spellcheck="false">
+        <button type="submit">Check</button>
+      </div>
+      <div class="examples" id="examples"></div>
+      <details class="key"><summary>Using a Coingecko Demo key (optional)</summary>
+        <div class="row"><input id="key" type="password" placeholder="CG-… (stays in this browser only)" autocomplete="off"><button type="button" id="key-save">Save</button></div>
+        <span class="n" id="key-note">Without a key the page uses the keyless onchain API, which allows about 30 calls a minute.</span>
+      </details>
+    </form>
+    <div id="status" class="status" role="status"></div>
+    <div id="result" hidden>
+      <div class="head">
+        <div>
+          <h2 id="r-name"></h2>
+          <div class="sub" id="r-sub"></div>
+        </div>
+        <div id="r-badge" class="badge"></div>
+      </div>
+      <p id="r-verdict" class="verdict"></p>
+      <div class="stats">
+        <div><span class="k">Echo share</span><span class="v" id="s-echo"></span><span class="n">volume that came back to the same wallet</span></div>
+        <div><span class="k">Position-moving volume</span><span class="v" id="s-real"></span><span class="n">of <span id="s-total"></span> in the last <span id="s-trades"></span> trades</span></div>
+        <div><span class="k">Same-transaction round trips</span><span class="v" id="s-atomic"></span><span class="n">bought and sold back in one transaction · top 5 wallets: <span id="s-top5"></span> of volume</span></div>
+        <div><span class="k">24h volume ÷ liquidity</span><span class="v" id="s-turn"></span><span class="n" id="s-turn-n"></span></div>
+      </div>
+      <div class="bars" id="bars" aria-label="Volume by wallet"></div>
+      <h3>Wallets behind the recent volume</h3>
+      <div class="tablewrap"><table id="wallets"><thead><tr><th>Wallet</th><th>Trades</th><th>Bought</th><th>Sold</th><th>Echo</th><th>Net</th></tr></thead><tbody></tbody></table></div>
+      <div class="verify">
+        <button id="verify-btn" type="button">Check 3 of these trades on Solana</button>
+        <span class="n">Pulls each transaction from a Solana RPC node and checks the signer and the token amount against Coingecko's record.</span>
+        <ul id="verify-out"></ul>
+      </div>
+      <p class="attr">Trades, pool and price data by <a href="https://www.coingecko.com/en/api">Coingecko API</a> · <span id="r-src"></span> · window: last <span id="r-span"></span></p>
+    </div>
+  </section>
+
+  <section id="study">
+    <h2>Today's study</h2>
+    <p class="sub" id="st-sub">Loading…</p>
+    <div class="cohorts" id="st-cohorts"></div>
+    <figure class="chart"><svg id="st-chart" viewBox="0 0 720 260" role="img" aria-label="Echo share by cohort"></svg><figcaption id="st-cap"></figcaption></figure>
+    <div class="findings" id="st-findings"></div>
+    <h3>Solana's top 20 pools by 24h volume, re-ranked by volume that moved positions</h3>
+    <div class="tablewrap"><table id="st-rank"><thead><tr><th>Volume rank</th><th>Pool</th><th>Liquidity</th><th>Reported 24h vol</th><th>Echo</th><th>Traders 24h</th><th>Rank by moved volume</th></tr></thead><tbody></tbody></table></div>
+    <p class="attr">Rank by moved volume applies each pool's echo share to its reported 24h volume (an estimate). Data by <a href="https://www.coingecko.com/en/api">Coingecko API</a> (onchain trending pools, pools, trades) · chain checks via Solana RPC · <a href="https://github.com/realcdh/echo-volume/tree/main/data">raw data</a></p>
+  </section>
+
+  <section id="method" class="method">
+    <h2>Method</h2>
+    <ol>
+      <li><b>Trades.</b> The pool's latest trades from Coingecko's <code>/onchain/networks/solana/pools/{pool}/trades</code> (up to 300). Each has the signing wallet, side and USD value.</li>
+      <li><b>Echo.</b> For each wallet, echo = 2 × min(bought, sold). Echo share = total echo ÷ total volume. Wash trades, sandwich bots and in-and-out bots all count; none of them leave a position behind.</li>
+      <li><b>Same-transaction round trips.</b> Volume in transactions where one wallet both bought and sold in the pool. No price can move between the two legs, so this is volume with no market risk at all.</li>
+      <li><b>Chain check.</b> A sample of trades is re-read from Solana itself (<code>getTransaction</code>): did the named wallet sign it, and did its token balance move by the reported amount?</li>
+      <li><b>Limits.</b> The window is the last 300 trades, which is minutes for busy pools and hours for quiet ones. A wallet that splits buys and sells across addresses is not caught, so echo share is a floor, not a ceiling. Not financial advice.</li>
+    </ol>
+  </section>
+</main>
+<footer class="wrap foot">Echo Volume · MIT · built for Long Tail (Coingecko × Superteam), December 2026 · Data by <a href="https://www.coingecko.com/en/api">Coingecko API</a></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
