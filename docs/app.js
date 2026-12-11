@@ -44,8 +44,12 @@ async function check(addr) {
     $("s-top5").textContent = pct(m.top5Share);
     $("s-atomic").textContent = pct(m.atomicShare);
     $("s-atomic").className = "v " + (m.atomicShare >= 0.5 ? "echo" : m.atomicShare < 0.05 ? "real" : "");
-    $("s-turn").textContent = reserve > 0 ? `${(vol24 / reserve).toFixed(1)}×` : "no liquidity";
-    $("s-turn-n").textContent = `${usd(vol24)} reported over 24h on ${usd(reserve)} of liquidity`;
+    // Under $1 of listed liquidity the ratio is meaningless (a $0.0003 reserve gave "138883551.5×"): say so instead.
+    const turn = vol24 / reserve;
+    $("s-turn").textContent = reserve >= 1 ? `${turn.toLocaleString("en-US", { maximumFractionDigits: turn >= 100 ? 0 : 1 })}×` : "n/a";
+    $("s-turn-n").textContent = reserve >= 1
+      ? `${usd(vol24)} reported over 24h on ${usd(reserve)} of liquidity`
+      : `${usd(vol24)} reported over 24h; Coingecko lists $0 liquidity for this pool`;
     // bar: echo vs position-moving, by wallet (top 12)
     const bars = $("bars");
     bars.innerHTML = "";
