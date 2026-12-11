@@ -5,7 +5,7 @@
 Paste a pool or token address. Echo Volume pulls the pool's latest trades from the Coingecko API, nets them out wallet by wallet and transaction by transaction, and shows how much of the volume moved a position and how much only went in and out. Then it reads those trades back from Solana: on 80 sampled trades, every signer matched the wallet Coingecko names and every swap leg showed up as a token transfer of the reported amount.
 
 - Live app: https://realcdh.github.io/echo-volume/ (static site, no backend, no key needed)
-- Demo video (under 3 minutes): {{VIDEO_URL}}
+- Demo video (under 3 minutes): https://youtu.be/7elosbB1V0A
 - Built for Long Tail (Coingecko × Superteam), Trading & Financial Markets track, December 2026.
 
 ![Pool check](docs/shots/check.png)
